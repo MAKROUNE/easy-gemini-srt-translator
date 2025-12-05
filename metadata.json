@@ -1,0 +1,5 @@
+{
+  "name": "Easy Gemini SRT Translator",
+  "description": "A professional-grade AI subtitle translator powered by Google Gemini. Upload SRT files, select your target language, and get translations instantly.",
+  "requestFramePermissions": []
+}
